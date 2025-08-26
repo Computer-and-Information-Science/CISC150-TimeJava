@@ -1,33 +1,15 @@
-1. Change the code so that instead of saying "Hello World" it says "Hello Object Oriented Programming", and then compile and test. 
-Additionally try these out and see what errors you get. Document your errors here in the readme. (This is taken from Exercise 3 in the text book).
+Exercise 2.3. The point of this exercise is to (1) use some of the arithmetic operators, and (2) start thinking about compound entities (like time of day) that are represented with multiple values.
 
-2. Try out each of the following errors. After you make each change, compile the program, read the error message (if there is one), and then fix the error.
+Edit the file called Time.java. From now on, we won’t remind you to start with a small, working program, but you should.
 
-  Remove one of the opening curly braces.
+1. Following the example program in Section 2.4, create variables named hour, minute, and second. Assign values that are roughly the current time. Use a 24-hour clock so that at 2:00 PM the value of hour is 14.
 
-  Remove one of the closing curly braces.
+2. Make the program calculate and display the number of seconds since midnight.
 
-  Instead of main, write mian.
+3. Calculate and display the number of seconds remaining in the day.
 
-  Remove the word static.
+4. Calculate and display the percentage of the day that has passed. You might run into problems when computing percentages with integers, so consider using floating-point.
 
-  Remove the word public.
+5. Change the values of hour, minute, and second to reflect the current time. Then write code to compute the elapsed time since you started working on this exercise.
 
-  Remove the word System.
-
-  Replace println with Println.
-
-  Replace println with print.
-
-  Delete one parenthesis.
-
-  Add an extra parenthesis.
-
-
-3. Fix the code so it works. Then change the code to use **escape sequences** to print the words object, oriented and programming each on their own line. Your ouput should look like:
-   Hello
-   Object
-   Oriented
-   Programming
-
-Commit and submit your changes.
+**Hint:* You might want to use additional variables to hold values during the computation. Variables that are used in a computation but never displayed are sometimes called “intermediate” or “temporary” variables.*
